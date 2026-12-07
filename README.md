@@ -1,5 +1,4 @@
-# Introduction-to-Optiperformer
-
+# OPTICAL LINK DESIGN
 
 ## Aim
 Download and install OptiPerformer software on your computer and run a sample file.
@@ -36,17 +35,27 @@ The system is *instrumented* with:
    - Use the forward/reverse buttons in the lower left to step through iterations.  
    - Note changes in received power and BER display (eye diagram, Q factor, BER) with fiber length.
   
-## TABULATION 
-<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/eb6676df-9e40-40a4-92c5-ed941bdf24ad" />
+<img width="757" height="388" alt="image" src="https://github.com/user-attachments/assets/d549da29-a3ac-4991-9f76-02c84dae3f1e" />
 
 ---
-## Observation
-<img width="1917" height="1027" alt="Screenshot 2026-10-15 134136" src="https://github.com/user-attachments/assets/5bacf02d-825a-4488-a9fd-b8d07b25059f" />
 
-<img width="883" height="717" alt="Screenshot 2026-10-15 134152" src="https://github.com/user-attachments/assets/105e3702-29b6-4d9d-b59c-8528d08c0437" />
+## TABLE
+
+<img width="683" height="800" alt="image" src="https://github.com/user-attachments/assets/6cc0c99b-85dd-4f40-a2c1-dda5ade07801" />
 
 ---
-## RESULT:
-Thus Optiperformer software was installed and Link performance is evaluated.
+
+## OUTPUT
+
+<img width="742" height="356" alt="image" src="https://github.com/user-attachments/assets/0e3076d9-925d-4388-91b6-3abeb49acfb9" />
+
+<img width="610" height="413" alt="image" src="https://github.com/user-attachments/assets/58dde1f4-ef1a-4431-98b3-6655e28f69af" />
+
+--- 
+
+## Result
+
+Link performer evaluatedd
+---
 
 
